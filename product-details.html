@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Налаштування ноутбука | Laptop-Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <a href="index.html">← Назад</a>
+        <a href="cart.html">Кошик 🛒</a>
+    </nav>
+</header>
+
+<div class="container">
+    <div style="display: flex; gap: 40px; align-items: flex-start;">
+        <div style="flex: 1;">
+            <img src="https://via.placeholder.com/500x350" alt="Laptop" style="width: 100%; border-radius: 10px;">
+        </div>
+
+        <div style="flex: 1;">
+            <h1>Ігровий ноутбук "Storm-X"</h1>
+            <p>Базова ціна: <span id="base-price">35000</span> грн</p>
+
+            <label>Об'єм оперативної пам'яті (RAM):</label>
+            <select id="ram">
+                <option value="0">8 GB (Базова)</option>
+                <option value="2500">16 GB (+2500 грн)</option>
+                <option value="6000">32 GB (+6000 грн)</option>
+            </select>
+
+            <label>Накопичувач (SSD):</label>
+            <select id="ssd">
+                <option value="0">512 GB SSD (Базова)</option>
+                <option value="2000">1 TB SSD (+2000 грн)</option>
+            </select>
+
+            <label>Колір:</label>
+            <select>
+                <option>Space Gray</option>
+                <option>Midnight Black</option>
+            </select>
+
+            <h3 style="color: #00adb5;">Разом: <span id="total-price">35000</span> грн</h3>
+            <button class="btn" onclick="addToCart()">Додати в кошик</button>
+        </div>
+    </div>
+</div>
+
+<script>
+    // Скрипт для автоматичного підрахунку ціни
+    const ramSelect = document.getElementById('ram');
+    const ssdSelect = document.getElementById('ssd');
+    const totalPriceDisplay = document.getElementById('total-price');
+
+    function updatePrice() {
+        let base = 35000;
+        let extra = parseInt(ramSelect.value) + parseInt(ssdSelect.value);
+        totalPriceDisplay.innerText = base + extra;
+    }
+
+    ramSelect.addEventListener('change', updatePrice);
+    ssdSelect.addEventListener('change', updatePrice);
+
+    function addToCart() {
+        alert("Товар додано в кошик!");
+    }
+</script>
+
+</body>
+</html>

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог ноутбуків | Laptop-Shop</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .catalog-layout {
+            display: grid;
+            grid-template-columns: 250px 1fr;
+            gap: 30px;
+            margin-top: 30px;
+        }
+
+        .filters {
+            background: #1f1f1f;
+            padding: 20px;
+            border-radius: 10px;
+            height: fit-content;
+            border: 1px solid #333;
+        }
+
+        .filter-group {
+            margin-bottom: 20px;
+        }
+
+        .filter-group h4 {
+            color: #00adb5;
+            margin-bottom: 10px;
+            border-bottom: 1px solid #333;
+            padding-bottom: 5px;
+        }
+
+        .filter-option {
+            display: block;
+            margin-bottom: 8px;
+            font-size: 0.9rem;
+            cursor: pointer;
+        }
+
+        .filter-option input {
+            width: auto;
+            margin-right: 10px;
+        }
+
+        .catalog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .product-card {
+            background: #1e1e1e;
+            padding: 15px;
+            border-radius: 10px;
+            border: 1px solid #333;
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .product-card:hover {
+            border-color: #00adb5;
+        }
+
+        .product-card img {
+            width: 100%;
+            border-radius: 5px;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo"><h2>LAPTOP-SHOP</h2></div>
+    <nav>
+        <a href="index.html">Головна</a>
+        <a href="catalog.html" style="color: #fff;">Каталог</a>
+        <a href="cart.html">Кошик 🛒</a>
+    </nav>
+</header>
+
+<div class="container">
+    <h1>Всі ноутбуки</h1>
+
+    <div class="catalog-layout">
+        <aside class="filters">
+            <div class="filter-group">
+                <h4>Бренд</h4>
+                <label class="filter-option"><input type="checkbox"> ASUS</label>
+                <label class="filter-option"><input type="checkbox"> Lenovo</label>
+                <label class="filter-option"><input type="checkbox"> Apple</label>
+                <label class="filter-option"><input type="checkbox"> MSI</label>
+            </div>
+
+            <div class="filter-group">
+                <h4>Ціна</h4>
+                <input type="range" min="10000" max="100000" step="1000">
+                <p style="font-size: 0.8rem;">Від 10 000 до 100 000 грн</p>
+            </div>
+
+            <div class="filter-group">
+                <h4>Оперативна пам'ять</h4>
+                <label class="filter-option"><input type="radio" name="ram"> 8 GB</label>
+                <label class="filter-option"><input type="radio" name="ram"> 16 GB</label>
+                <label class="filter-option"><input type="radio" name="ram"> 32 GB</label>
+            </div>
+
+            <button class="btn" style="width: 100%;">Застосувати</button>
+        </aside>
+
+        <main class="catalog-grid">
+            <div class="product-card">
+                <img src="https://via.placeholder.com/200x150" alt="Laptop">
+                <h3>ASUS ROG Strix</h3>
+                <p>45 000 грн</p>
+                <a href="product-details.html" class="btn" style="padding: 8px 15px; font-size: 14px;">Детальніше</a>
+            </div>
+            <div class="product-card">
+                <img src="https://via.placeholder.com/200x150" alt="Laptop">
+                <h3>MacBook Air M2</h3>
+                <p>52 000 грн</p>
+                <a href="product-details.html" class="btn" style="padding: 8px 15px; font-size: 14px;">Детальніше</a>
+            </div>
+            <div class="product-card">
+                <img src="https://via.placeholder.com/200x150" alt="Laptop">
+                <h3>Lenovo Legion 5</h3>
+                <p>38 000 грн</p>
+                <a href="product-details.html" class="btn" style="padding: 8px 15px; font-size: 14px;">Детальніше</a>
+            </div>
+            <div class="product-card">
+                <img src="https://via.placeholder.com/200x150" alt="Laptop">
+                <h3>MSI Katana</h3>
+                <p>33 500 грн</p>
+                <a href="product-details.html" class="btn" style="padding: 8px 15px; font-size: 14px;">Детальніше</a>
+            </div>
+        </main>
+    </div>
+</div>
+
+<footer>
+    <div class="container" style="text-align: center; color: #888;">
+        <p>&copy; 2026 Laptop-Shop. Всі права захищені.</p>
+    </div>
+</footer>
+
+</body>
+</html>

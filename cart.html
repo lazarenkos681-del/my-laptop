@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ваш Кошик | Laptop-Shop</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .cart-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 30px;
+            background: #1f1f1f;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .cart-table th, .cart-table td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid #333;
+        }
+
+        .cart-table th {
+            background-color: #2d2d2d;
+            color: #00adb5;
+        }
+
+        .product-info {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .product-img {
+            width: 80px;
+            height: 60px;
+            background: #333;
+            border-radius: 5px;
+        }
+
+        .cart-summary {
+            margin-top: 30px;
+            background: #1f1f1f;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: right;
+            border: 1px solid #333;
+        }
+
+        .remove-btn {
+            color: #ff4d4d;
+            cursor: pointer;
+            background: none;
+            border: none;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <nav>
+        <a href="index.html">← На головну</a>
+        <a href="catalog.html">Каталог</a>
+    </nav>
+</header>
+
+<div class="container">
+    <h1>🛒 Ваш кошик</h1>
+
+    <table class="cart-table">
+        <thead>
+            <tr>
+                <th>Товар</th>
+                <th>Характеристики</th>
+                <th>Ціна</th>
+                <th>Дія</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>
+                    <div class="product-info">
+                        <div class="product-img"></div>
+                        <span>Gaming Pro X</span>
+                    </div>
+                </td>
+                <td>16GB RAM, 1TB SSD, Gray</td>
+                <td>39 500 грн</td>
+                <td><button class="remove-btn">Видалити</button></td>
+            </tr>
+            <tr>
+                <td>
+                    <div class="product-info">
+                        <div class="product-img"></div>
+                        <span>Ultra Slim Air</span>
+                    </div>
+                </td>
+                <td>8GB RAM, 512GB SSD, Black</td>
+                <td>42 000 грн</td>
+                <td><button class="remove-btn">Видалити</button></td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div class="cart-summary">
+        <h3>Загальна сума: <span style="color: #00adb5;">81 500 грн</span></h3>
+        <button class="btn" onclick="checkout()">Оформити замовлення</button>
+    </div>
+</div>
+
+<script>
+    function checkout() {
+        alert("Дякуємо! Ваше замовлення прийнято. Менеджер зв'яжеться з вами.");
+    }
+</script>
+
+</body>
+</html>

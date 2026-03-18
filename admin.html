@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Панель керування | Laptop-Shop</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            display: flex;
+            min-height: 100vh;
+        }
+
+        .sidebar {
+            width: 250px;
+            background: #1f1f1f;
+            border-right: 1px solid #333;
+            padding: 20px;
+        }
+
+        .sidebar h2 {
+            color: #00adb5;
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+        }
+
+        .sidebar nav a {
+            display: block;
+            padding: 12px;
+            color: #ccc;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-bottom: 5px;
+        }
+
+        .sidebar nav a:hover, .sidebar nav a.active {
+            background: #2d2d2d;
+            color: #00adb5;
+        }
+
+        .main-content {
+            flex: 1;
+            padding: 40px;
+            background: #121212;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+
+        .stat-card {
+            background: #1f1f1f;
+            padding: 20px;
+            border-radius: 10px;
+            border: 1px solid #333;
+            text-align: center;
+        }
+
+        .stat-card h3 {
+            font-size: 2rem;
+            margin: 10px 0;
+            color: #00adb5;
+        }
+
+        .admin-table {
+            width: 100%;
+            border-collapse: collapse;
+            background: #1f1f1f;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .admin-table th, .admin-table td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid #333;
+        }
+
+        .admin-table th {
+            background: #2d2d2d;
+        }
+
+        .status-badge {
+            padding: 5px 10px;
+            border-radius: 15px;
+            font-size: 12px;
+            background: #008f95;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+<aside class="sidebar">
+    <h2>💻 Admin Panel</h2>
+    <nav>
+        <a href="#" class="active">Головна</a>
+        <a href="catalog.html" target="_blank">Товари</a>
+        <a href="cart.html" target="_blank">Замовлення</a>
+        <a href="index.html">Вихід на сайт</a>
+    </nav>
+</aside>
+
+<main class="main-content">
+    <h1>Огляд магазину</h1>
+    
+    <div class="stats-grid">
+        <div class="stat-card">
+            <p>Продано ноутбуків</p>
+            <h3>124</h3>
+        </div>
+        <div class="stat-card">
+            <p>Нових замовлень</p>
+            <h3>8</h3>
+        </div>
+        <div class="stat-card">
+            <p>Прибуток (місяць)</p>
+            <h3>450к грн</h3>
+        </div>
+    </div>
+
+    <h2>Останні замовлення</h2>
+    <table class="admin-table">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Клієнт</th>
+                <th>Товар</th>
+                <th>Сума</th>
+                <th>Статус</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>#1042</td>
+                <td>Дмитро К.</td>
+                <td>Gaming Pro X (16GB RAM)</td>
+                <td>37 500 грн</td>
+                <td><span class="status-badge">В дорозі</span></td>
+            </tr>
+            <tr>
+                <td>#1041</td>
+                <td>Анна М.</td>
+                <td>Ultra Slim Air (8GB RAM)</td>
+                <td>42 000 грн</td>
+                <td><span class="status-badge" style="background: #4caf50;">Виконано</span></td>
+            </tr>
+            <tr>
+                <td>#1040</td>
+                <td>Ігор С.</td>
+                <td>Work Station 15</td>
+                <td>28 000 грн</td>
+                <td><span class="status-badge" style="background: #f44336;">Очікує оплати</span></td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div style="margin-top: 30px;">
+        <button class="btn" onclick="alert('Форма додавання товару відкрита!')">+ Додати новий ноутбук</button>
+    </div>
+</main>
+
+</body>
+</html>

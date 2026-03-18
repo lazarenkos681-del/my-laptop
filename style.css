@@ -1,0 +1,56 @@
+/* Загальні стилі для всього сайту */
+body {
+    background-color: #121212;
+    color: #e0e0e0;
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    line-height: 1.6;
+}
+
+header, footer {
+    background-color: #1f1f1f;
+    padding: 20px;
+    border-bottom: 1px solid #333;
+}
+
+nav a {
+    color: #00adb5;
+    text-decoration: none;
+    margin-right: 20px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #00fff2;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+}
+
+.btn {
+    background-color: #00adb5;
+    color: #fff;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.btn:hover {
+    background-color: #008f95;
+}
+
+/* Форми та вибір характеристик */
+select, input {
+    background: #2d2d2d;
+    color: #fff;
+    border: 1px solid #444;
+    padding: 10px;
+    border-radius: 5px;
+    width: 100%;
+    margin-bottom: 15px;
+}

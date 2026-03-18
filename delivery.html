@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Доставка та Оплата | Laptop-Shop</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .info-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            margin-top: 40px;
+        }
+
+        .info-card {
+            background: #1f1f1f;
+            padding: 30px;
+            border-radius: 15px;
+            border: 1px solid #333;
+        }
+
+        .info-card h2 {
+            color: #00adb5;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-top: 0;
+        }
+
+        .info-card ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .info-card ul li {
+            margin-bottom: 15px;
+            padding-left: 25px;
+            position: relative;
+        }
+
+        .info-card ul li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #00adb5;
+            font-weight: bold;
+        }
+
+        .guarantee-box {
+            background: linear-gradient(90deg, #1f1f1f, #2d2d2d);
+            padding: 20px;
+            border-left: 4px solid #00adb5;
+            margin-top: 30px;
+            border-radius: 0 10px 10px 0;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo"><h2>LAPTOP-SHOP</h2></div>
+    <nav>
+        <a href="index.html">Головна</a>
+        <a href="catalog.html">Каталог</a>
+        <a href="cart.html">Кошик 🛒</a>
+    </nav>
+</header>
+
+<div class="container">
+    <h1 style="text-align: center;">Доставка та оплата</h1>
+    <p style="text-align: center; color: #888;">Ми робимо все, щоб ви отримали свій ноутбук якомога швидше та безпечніше.</p>
+
+    <div class="info-section">
+        <div class="info-card">
+            <h2>🚚 Доставка</h2>
+            <ul>
+                <li><strong>Нова Пошта:</strong> До відділення або кур'єром (1-2 дні).</li>
+                <li><strong>Самовивіз:</strong> З нашого магазину в Києві (безкоштовно).</li>
+                <li><strong>Кур'єр Laptop-Shop:</strong> Експрес-доставка по місту в день замовлення.</li>
+                <li><strong>Поштомати:</strong> Зручний варіант для невеликих аксесуарів.</li>
+            </ul>
+        </div>
+
+        <div class="info-card">
+            <h2>💳 Оплата</h2>
+            <ul>
+                <li><strong>При отриманні:</strong> Накладений платіж після огляду товару.</li>
+                <li><strong>Онлайн на сайті:</strong> Карткою Visa/MasterCard без комісії.</li>
+                <li><strong>Оплата частинами:</strong> Розстрочка від ПриватБанку або Монобанку.</li>
+                <li><strong>Безготівковий розрахунок:</strong> Для юридичних осіб (з ПДВ).</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="guarantee-box">
+        <h4>🛡️ Перевірка перед оплатою</h4>
+        <p>Ви маєте право розпакувати ноутбук у присутності кур'єра або працівника пошти, увімкнути його та перевірити характеристики перед тим, як віддавати гроші.</p>
+    </div>
+</div>
+
+<footer>
+    <div class="container" style="text-align: center; color: #888; margin-top: 50px;">
+        <p>&copy; 2026 Laptop-Shop. Всі права захищені.</p>
+    </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакти | Laptop-Shop</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .contact-wrapper {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            margin-top: 40px;
+        }
+
+        .contact-info h3 {
+            color: #00adb5;
+            margin-top: 25px;
+        }
+
+        .contact-form {
+            background: #1f1f1f;
+            padding: 30px;
+            border-radius: 15px;
+            border: 1px solid #333;
+        }
+
+        .map-placeholder {
+            width: 100%;
+            height: 300px;
+            background: #2d2d2d;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #555;
+            border: 1px dashed #444;
+            margin-top: 20px;
+        }
+
+        textarea {
+            width: 100%;
+            background: #2d2d2d;
+            color: #fff;
+            border: 1px solid #444;
+            padding: 10px;
+            border-radius: 5px;
+            margin-bottom: 15px;
+            resize: vertical;
+            min-height: 100px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo"><h2>LAPTOP-SHOP</h2></div>
+    <nav>
+        <a href="index.html">Головна</a>
+        <a href="catalog.html">Каталог</a>
+        <a href="cart.html">Кошик 🛒</a>
+    </nav>
+</header>
+
+<div class="container">
+    <h1>Зв'яжіться з нами</h1>
+    <p style="color: #888;">Маєте запитання щодо характеристик або наявності? Напишіть нам!</p>
+
+    <div class="contact-wrapper">
+        <div class="contact-info">
+            <h3>📍 Адреса офісу</h3>
+            <p>м. Київ, вул. Хрещатик, 1 (Бізнес-центр "Київ")</p>
+
+            <h3>📞 Телефони</h3>
+            <p>Відділ продажу: 0-800-500-100<br>Сервісний центр: 0-800-600-200</p>
+
+            <h3>📧 Електронна пошта</h3>
+            <p>sales@laptopshop.ua<br>support@laptopshop.ua</p>
+
+            <h3>⏰ Графік роботи</h3>
+            <p>Пн-Пт: 09:00 – 20:00<br>Сб-Нд: 10:00 – 18:00</p>
+
+            <div class="map-placeholder">
+                <p>[ Тут буде ваша Google Карта ]</p>
+            </div>
+        </div>
+
+        <div class="contact-form">
+            <h3>Напишіть нам</h3>
+            <form id="feedbackForm">
+                <label>Ваше ім'я</label>
+                <input type="text" placeholder="Олександр" required>
+                
+                <label>Ваш Email</label>
+                <input type="email" placeholder="alex@mail.com" required>
+
+                <label>Повідомлення</label>
+                <textarea placeholder="Який ноутбук краще підійде для дизайнера?"></textarea>
+
+                <button type="submit" class="btn" style="width: 100%;">Надіслати повідомлення</button>
+            </form>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <div class="container" style="text-align: center; color: #888; margin-top: 50px;">
+        <p>&copy; 2026 Laptop-Shop. Всі права захищені.</p>
+    </div>
+</footer>
+
+<script>
+    document.getElementById('feedbackForm').onsubmit = function(e) {
+        e.preventDefault();
+        alert('Дякуємо за звернення! Ми відповімо вам протягом 30 хвилин.');
+    };
+</script>
+
+</body>
+</html>

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вхід та Реєстрація | Laptop-Shop</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .auth-container {
+            max-width: 400px;
+            margin: 100px auto;
+            background: #1f1f1f;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            border: 1px solid #333;
+        }
+
+        .auth-tabs {
+            display: flex;
+            justify-content: space-around;
+            margin-bottom: 30px;
+            border-bottom: 1px solid #333;
+        }
+
+        .tab {
+            padding: 10px 20px;
+            cursor: pointer;
+            color: #888;
+            transition: 0.3s;
+        }
+
+        .tab.active {
+            color: #00adb5;
+            border-bottom: 2px solid #00adb5;
+        }
+
+        .auth-form {
+            display: none;
+        }
+
+        .auth-form.active {
+            display: block;
+        }
+
+        .auth-form h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .social-login {
+            margin-top: 20px;
+            text-align: center;
+            border-top: 1px solid #333;
+            padding-top: 20px;
+        }
+
+        .google-btn {
+            background: #db4437;
+            color: white;
+            border: none;
+            padding: 10px;
+            width: 100%;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <nav>
+        <a href="index.html">← На головну</a>
+    </nav>
+</header>
+
+<div class="container">
+    <div class="auth-container">
+        <div class="auth-tabs">
+            <div class="tab active" onclick="switchTab('login')">Вхід</div>
+            <div class="tab" onclick="switchTab('register')">Реєстрація</div>
+        </div>
+
+        <div id="login-form" class="auth-form active">
+            <h2>З поверненням!</h2>
+            <form>
+                <label>Email</label>
+                <input type="email" placeholder="example@mail.com" required>
+                <label>Пароль</label>
+                <input type="password" placeholder="••••••••" required>
+                <button type="submit" class="btn" style="width: 100%;">Увійти</button>
+            </form>
+        </div>
+
+        <div id="register-form" class="auth-form">
+            <h2>Створити акаунт</h2>
+            <form>
+                <label>Ваше ім'я</label>
+                <input type="text" placeholder="Іван Іванов" required>
+                <label>Email</label>
+                <input type="email" placeholder="example@mail.com" required>
+                <label>Паро_ль</label>
+                <input type="password" placeholder="Мінімум 8 символів" required>
+                <button type="submit" class="btn" style="width: 100%;">Зареєструватися</button>
+            </form>
+        </div>
+
+        <div class="social-login">
+            <p style="font-size: 0.8rem; margin-bottom: 10px;">Або увійдіть через</p>
+            <button class="google-btn">G Google</button>
+        </div>
+    </div>
+</div>
+
+<script>
+    function switchTab(type) {
+        const loginForm = document.getElementById('login-form');
+        const registerForm = document.getElementById('register-form');
+        const tabs = document.querySelectorAll('.tab');
+
+        if (type === 'login') {
+            loginForm.classList.add('active');
+            registerForm.classList.remove('active');
+            tabs[0].classList.add('active');
+            tabs[1].classList.remove('active');
+        } else {
+            loginForm.classList.remove('active');
+            registerForm.classList.add('active');
+            tabs[0].classList.remove('active');
+            tabs[1].classList.add('active');
+        }
+    }
+</script>
+
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Про нас | Laptop-Shop</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .about-section {
+            text-align: center;
+            padding: 50px 0;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .feature-card {
+            background: #1f1f1f;
+            padding: 30px;
+            border-radius: 15px;
+            border: 1px solid #333;
+            transition: 0.3s;
+        }
+
+        .feature-card:hover {
+            border-color: #00adb5;
+            transform: translateY(-10px);
+        }
+
+        .feature-card h3 {
+            color: #00adb5;
+            margin-bottom: 15px;
+        }
+
+        .about-text {
+            max-width: 800px;
+            margin: 0 auto 50px;
+            line-height: 1.8;
+            font-size: 1.1rem;
+            color: #ccc;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo"><h2>LAPTOP-SHOP</h2></div>
+    <nav>
+        <a href="index.html">Головна</a>
+        <a href="catalog.html">Каталог</a>
+        <a href="cart.html">Кошик 🛒</a>
+    </nav>
+</header>
+
+<div class="container">
+    <div class="about-section">
+        <h1>Наша історія</h1>
+        <div class="about-text">
+            <p>Laptop-Shop розпочав свій шлях у 2016 році як невелика майстерня. Сьогодні ми — провідний онлайн-магазин, який дозволяє кожному клієнту стати архітектором свого пристрою. Ми віримо, що ноутбук має підлаштовуватися під людину, а не навпаки.</p>
+        </div>
+
+        <h2 style="margin-top: 60px;">Наші переваги</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <h3>🛠️ Кастомізація</h3>
+                <p>Ви самі обираєте об'єм пам'яті та тип накопичувача для кожної моделі.</p>
+            </div>
+            <div class="feature-card">
+                <h3>🚀 Швидкість</h3>
+                <p>Збірка та доставка вашого ідеального ноутбука займає не більше 48 годин.</p>
+            </div>
+            <div class="feature-card">
+                <h3>💎 Якість</h3>
+                <p>Ми використовуємо лише сертифіковані комплектуючі від світових брендів.</p>
+            </div>
+            <div class="feature-card">
+                <h3>📞 Підтримка</h3>
+                <p>Наші експерти готові допомогти з вибором характеристик у будь-який час.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <div class="container" style="text-align: center; color: #888; margin-top: 50px;">
+        <p>&copy; 2026 Laptop-Shop. Всі права захищені.</p>
+    </div>
+</footer>
+
+</body>
+</html>
