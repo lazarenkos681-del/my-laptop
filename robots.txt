@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Посилання на вашу майбутню карту сайту (для Google)
+Sitemap: https://ваш-логін.github.io/my-laptop-shop/sitemap.xml
